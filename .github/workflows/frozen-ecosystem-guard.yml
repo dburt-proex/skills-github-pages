@@ -1,0 +1,15 @@
+name: Frozen Ecosystem Guard
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  frozen:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "HALT: dburt-proex/skills-github-pages is ARCHIVED/NON_STRATEGIC."
+          echo "Do not use this repository as an ecosystem dependency or authority source."
+          exit 1
